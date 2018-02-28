@@ -6,6 +6,7 @@ Descriptions les plus détaillées possible du site pour sa refonte. Extrait des
 * [[Structure du site et navigation]] : header, footer, ...
 * [[Page d'accueil]] : composition de la page et des remontées
 * [[Utilisateur]] : de la connexion à l'adhésion
+
 * Types de contenus/élements et templates de page
 ** [[page d'une Actu]]
 ** [[page d'un Meetup]]
@@ -15,10 +16,12 @@ Descriptions les plus détaillées possible du site pour sa refonte. Extrait des
 ** [[page d'une offre d'emploi]]
 ** [[page d'un groupe local]]
 ** [[Page statique simple]]
+
 * *Fonctionnalités spécifiques* : 
 ** [[Recherche]]
 ** [[Adhésion en ligne]]
 ** [[page contacts]]
+
 * *Pages dynamiques*
 ** [[page offres d'emploi]]
 ** [[page planète]]
