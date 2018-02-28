@@ -6,7 +6,7 @@ Descriptions les plus détaillées possible du site pour sa refonte. Extrait des
 * [[Structure du site et navigation]] : header, footer, ...
 * [[Page d'accueil]] : composition de la page et des remontées
 * [[Utilisateur]] : de la connexion à l'adhésion
-* *Types de contenus/élements et templates de page*
+* Types de contenus/élements et templates de page
 ** [[page d'une Actu]]
 ** [[page d'un Meetup]]
 ** [[page d'un event asso]]
