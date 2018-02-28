@@ -8,14 +8,14 @@ Descriptions les plus détaillées possible du site pour sa refonte. Extrait des
 * [[Utilisateur]] : de la connexion à l'adhésion
 
 * Types de contenus/élements et templates de page
-** [[page d'une Actu]]
-** [[page d'un Meetup]]
-** [[page d'un event asso]]
-** [[page d'un Article planète]]
-** [[page d'une société]]
-** [[page d'une offre d'emploi]]
-** [[page d'un groupe local]]
-** [[Page statique simple]]
+  * [[page d'une Actu]]
+  * [[page d'un Meetup]]
+  * [[page d'un event asso]]
+  * [[page d'un Article planète]]
+  * [[page d'une société]]
+  * [[page d'une offre d'emploi]]
+  * [[page d'un groupe local]]
+  * [[Page statique simple]]
 
 * *Fonctionnalités spécifiques* : 
 ** [[Recherche]]
