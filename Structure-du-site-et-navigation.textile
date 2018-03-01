@@ -60,9 +60,7 @@ h4. Header pages intérieurs
 |*Section*|*Description*|
 |+1ère ligne+| %{color:#064771}Fond bleu foncé%|
 |Logo Drupal fr|Logo, clic : retour sur la [[page d'accueil]]|
-|Entrées du menu principal|liens du "Menu principal":https://team.drupalfr.org/projects/les-projets-de-l-asso/wiki/Structure_du_site_et_navigation#Menu-principal-arbo,
-Défaut : ras
-Actif : gras|
+|Entrées du menu principal|liens du [[Menu principal]]|
 |Recherche|champ texte à gauche picto loupe pour valider la recherche (sert de submit)|
 |Download|picto lien vers la [[page télécharger]] |
 |User|picto lien vers /user, au clic apparition menu utilisateur|
@@ -92,7 +90,7 @@ h4. Header de la HP
 
 Sur la page d'accueil le menu est un peu différent : 
 * le logo drupal est au dessus et centré
-* à droite du logo on retrouve juste la recherche (download et user apparaissent au scroll voir "les comportements au scroll du header":https://team.drupalfr.org/projects/les-projets-de-l-asso/wiki/Structure_du_site_et_navigation#Comportements-du-Header
+* à droite du logo on retrouve juste la recherche (download et user apparaissent au scroll voir les comportements au scroll du header (Comportements-du-Header)
 * en dessous centré les entrées de menu 1
 
 h4. Comportements du Header
