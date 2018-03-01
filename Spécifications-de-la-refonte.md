@@ -3,7 +3,7 @@ Test de page wiki
 
 Descriptions les plus détaillées possible du site pour sa refonte. Extraits des maquettes et des notes de réunion pour la mise en place : 
 
-h2. Structure du site
+## Structure du site
 
 * [[Structure du site et navigation]] : header, footer, ...
 * [[Page d'accueil]] : composition de la page et des remontées
@@ -29,7 +29,7 @@ h2. Structure du site
   * [[page Forum]]
   * [[page Groupes locaux]]
 
-h2. Menu principal : arbo
+## Menu principal : arbo
 
 * *Découvrir* : [[page découvrir drupal]]
   * Découvrir Drupal : [[page découvrir drupal]]
@@ -61,7 +61,7 @@ h2. Menu principal : arbo
   * Les événements : [[page event asso]]
   * Contact : [[page contacts]]
 
-h2. Besoins pour la refonte
+## Besoins pour la refonte
 
 * [[Éléments graphiques manquants]]
 * [[Question - points à revoir]]
