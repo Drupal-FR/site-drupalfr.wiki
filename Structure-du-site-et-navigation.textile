@@ -1,0 +1,173 @@
+h1. Structure du site et navigation
+
+h2. Structure des pages
+
+
+|!>{width: 60%}https://www.drupal.fr/sites/default/files/capture_decran_2017-02-16_a_10.41.07.png!|- Le site est sur fond bleu
+- Header + footer n'ont pas de limites
+- le centre de la page est en fond blanc et dans une boite faisant la largeur de la page|
+
+h3. Zones et régions des pages
+
+|\3=.Header|
+|\3=.Entête de page|
+|\2=.Zone contenu|Sidebar|
+|\3=.Pieds de page|
+
+* Header/Footer : toute la largeur de la page
+* Zone centrale : 
+** Les pages de contenu commencent par une zone d'entête qui prend toute la largeur
+** La zone est ensuite divisé en deux zones : 2/3 - 1/3 pour la sidebar
+** La sidebar est optionnelle
+
+!https://www.drupal.fr/sites/default/files/capture_decran_2017-02-16_a_15.22.09.png!
+
+* header (jaune)
+* entête de page (vert)
+* sidebar (rose)
+* zone de contenu (bleu)
+
+!https://www.drupal.fr/sites/default/files/larger-header.png!
+
+* Pleine largeur : 
+** certaines maquettes laissent à penser que l'entête comme le menu est en plein largeur (non boxé)
+** seule la zone en dessous pouvant être complétée d'une sidebar est boxée
+
+*Attention : il semble que les maquettes proposent deux cas de pages :*
+* Cas des titres
+** le H1 de la page est dans la zone d'entête
+** le h1 de la page est dans la zone de contenu
+* Case de la HP
+** la HP est en pleine largeur de page
+** les autres pages sont dans une cadre à fond blanc et contour bleu
+* Camp : 
+** prévoir une zone avant l'entête de page pour une bannière d'un camp
+
+> voir si on ne peut pas uniformiser ces affichages pour gérer plus simplement les types de tpl
+
+h2. Codes couleur : 
+
+!{width: 60%}https://www.drupal.fr/sites/default/files/capture_decran_2017-02-16_a_10.43.52.png!
+
+h2. Navigation du site
+
+h3. Header : menu et sous menu
+
+h4. Header pages intérieurs
+
+!https://www.drupal.fr/sites/default/files/capture_decran_2017-02-16_a_10.45.13.png!
+
+|*Section*|*Description*|
+|+1ère ligne+| %{color:#064771}Fond bleu foncé%|
+|Logo Drupal fr|Logo, clic : retour sur la [[page d'accueil]]|
+|Entrées du menu principal|liens du "Menu principal":https://team.drupalfr.org/projects/les-projets-de-l-asso/wiki/Structure_du_site_et_navigation#Menu-principal-arbo,
+Défaut : ras
+Actif : gras|
+|Recherche|champ texte à gauche picto loupe pour valider la recherche (sert de submit)|
+|Download|picto lien vers la [[page télécharger]] |
+|User|picto lien vers /user, au clic apparition menu utilisateur|
+|+2ème ligne+| %{color:#07788E}Fond bleu clair% |
+|x liens|sous menu (niveau 2)
+Défaut : blanc
+Actif : Gras, parent actif Gras|
+
+* Par défaut, on ne voit pas le niveau 2
+** Si je clique sur une des entrées du niveau 1, je vois les sous pages niveau 2
+** le premier lien de niveau 2 correspond à l'entrée du niveau 1
+
+Ex : 
+* Niveau 1 Emploi : liste des jobs
+** Niveau 2 :
+*** Offres d'emploi : liste des jobs
+*** Annuaire des sociétés : autre page
+
+%{background:#6778BE;color:white}Changements par rapport à la maquette%
+
+* Ajout du picto User à droite
+* Menu niveau 1 : augmenter la taille de la police
+
+h4. Header de la HP
+
+!https://www.drupal.fr/sites/default/files/capture_decran_2017-02-16_a_15.08.33.png!
+
+Sur la page d'accueil le menu est un peu différent : 
+* le logo drupal est au dessus et centré
+* à droite du logo on retrouve juste la recherche (download et user apparaissent au scroll voir "les comportements au scroll du header":https://team.drupalfr.org/projects/les-projets-de-l-asso/wiki/Structure_du_site_et_navigation#Comportements-du-Header
+* en dessous centré les entrées de menu 1
+
+h4. Comportements du Header
+
+* Page d'accueil : format centré plus haut
+* Toutes les autres pages : header 1 ligne + second menu sur une autre ligne en dessous
+
+* Dans tous les cas, au scroll ces deux lignes restent en sticky en haut de page.
+* Dans le cas de la HP, le header haut se transforme en header simple et se pose en sticky
+
+h3. Footer
+
+!https://www.drupal.fr/sites/default/files/footer.png!
+
+|*Section*|*Description*|
+|+Colonne 1+||
+|Qui sommes-nous ?|Texte court sur le périmètre du site|
+|+Colonne 2+||
+|Liens|Rappel des liens de niveau 1|
+|+Colonne 3+||
+|Newsletter|bloc d'inscription à la NL|
+|Réseaux sociaux|Liens vers les pages diverses|
+|Contact|Liens vers la [[page de contacts]]|
+|+Dernière ligne+||
+|Liste de liens|liens vers des pages statiques|
+
+h4. Colonne 1 : Qui sommes-nous ?
+
+* *Texte à écrire*
+
+h4. Liens colonne 2
+
+* *Découvrir Drupal* : [[page découvrir]]
+* *Documentation* : [[page documentation accueil]]
+* *Assistance* : [[page FAQ]]
+* *Emploi* : [[page offres d'emploi]]
+* *Communauté* : [[page présentation communauté]]
+* *L'association* : [[page présentation asso]]
+
+h4. Colonne 3
+
+* Garder le contact : [[bloc d'inscription à la newsletter]]
+* Suivez-nous sur : 
+** twitter / facebook / linkedIn
+* Contact : [[page de contacts]]
+
+h3. Dernière ligne : liens statiques
+
+* à propos : [[page à propos]]
+* Adhérer : [[page adhérer]]
+* Télécharger : [[page télécharger]]
+
+h2. Composition des pages / types de tpl
+
+* Types
+** Page tpl avec paragraphe :
+*** premiers champs > bloc bleu
+*** paragraphes
+*** références à des blocs
+
+|HP|page tpl paragraphe|
+|page découvrir|page tpl paragraphe|
+|page liste références|Vue centrée|
+|page FAQ|page tpl (avec blocs en sidebar)|
+|Forum|custom|
+|Communauté|page tpl paragraphe|
+|Meetups|vue custom rbnb|
+|Page détail camp|tpl à part|
+|Page planète|vue centrée|
+|page d'un user|page d'un user|
+|l'asso|page paragraphe|
+|contribuer|page paragraphe avec une sidebar|
+|adhérer|page paragraphe|
+|liste des actus|vue avec sidebar|
+|liste des emplois|vue|
+|téléchargement|vue avec sidebar|
+
+Il manque : Page médiathèque, la liste des camps, modes de contact
