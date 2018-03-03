@@ -1,13 +1,13 @@
 ## Installation
 
 * [Généralités](installation)
-* [Docker](installation/docker)
-* [Autre](installation/autre)
+* [Docker](docker)
+* [Autre](autre)
 
 ## Git
 
-* [Branches](git/branches)
-* [Workflow](git/workflow)
+* [Branches](branches)
+* [Workflow](workflow)
 
 ## Front-End
 
