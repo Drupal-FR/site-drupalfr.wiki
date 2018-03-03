@@ -39,3 +39,9 @@
     * Remettre la protection de push sur la 8.x-1.x
 * Supprimer la branche NOM_BRANCHE une fois mergée.
 * Fermer issue et/ou pull request.
+
+## Remarques sur la gestion de la configuration Drupal
+
+Nous sommes passés de Features à Config split, Config ignore, Config installer.
+
+**Attention :** lors de l'utilisation de `drush config:export` pour exporter les changement, les paramètres de Config ignore sont ignorés. Merci de faire attention et dé vérifier vos modifications de code avant de commiter.
