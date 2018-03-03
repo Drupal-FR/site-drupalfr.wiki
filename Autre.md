@@ -1,0 +1,25 @@
+## Pré-requis
+
+* Composer
+* PHP 7.1+
+* un serveur web (plutôt Apache) paramétré avec un virtual host sur un nom de domaine local
+* une base de données (plutôt Mysql / Mariadb / Percona) avec un nom d'utilisateur
+* un serveur Solr (6+, 7+ conseillé) paramétré avec la configuration fournie par le module search API solr (sinon certaines pages ou blocs ne fonctionneront pas)
+
+Facultatif :
+* un serveur Varnish : si non utilisé, configuration du module Purge à retirer
+* un serveur Redis : si non utilisé, commenter la configuration dans le fichier `conf/drupal/default/settings.local.php`
+* NodeJs (8+) : pour pouvoir compiler les assets
+
+Voir les Dockerfile suivants pour avoir plus de détails sur les librairies installées :
+* https://github.com/FlorentTorregrosa/docker-drupal-project/blob/8.x/docker-images/php-apache/Dockerfile
+* https://github.com/FlorentTorregrosa/docker-drupal-project/blob/8.x/docker-images/php-apache-dev/Dockerfile
+
+## Installation
+
+* Se placer à la racine du projet
+* Lancer le script : `scripts/init.sh`
+* Adapter les fichiers suivants à votre configuration:
+  * scripts/script-parameters.local.sh
+  * conf/drupal/default/settings.local.php
+* Lancer le script : `scripts/install.sh`
