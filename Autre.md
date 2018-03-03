@@ -1,10 +1,10 @@
 ## Pré-requis
 
 * Composer
-* PHP 7.1+
+* PHP 5.6+ (7.1+ recommandé)
 * un serveur web (plutôt Apache) paramétré avec un virtual host sur un nom de domaine local
 * une base de données (plutôt Mysql / Mariadb / Percona) avec un nom d'utilisateur
-* un serveur Solr (6+, 7+ conseillé) paramétré avec la configuration fournie par le module search API solr (sinon certaines pages ou blocs ne fonctionneront pas)
+* un serveur Solr (6+, 7+ recommandé) paramétré avec la configuration fournie par le module search API solr (sinon certaines pages ou blocs ne fonctionneront pas)
 
 Facultatif :
 * un serveur Varnish : si non utilisé, configuration du module Purge à retirer
