@@ -1,0 +1,31 @@
+h1. Page planète
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677702/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677702/comments
+
+h2. Structure de la page : 
+
+h3. Nom de la page / filtres
+
+!>https://www.drupal.fr/sites/default/files/plan1.png!
+
+* Titre de la page : à changer
+* Sous titre
+* Filtres des articles : *comment pourrons-nous
+
+*Changements par rapport à la maquette*
+* Sous titre : ajouter un lien vers le flux des articles + explication sur les micro data pour avoir des tags dans les articles
+* facette : à voir en fonction des articles retournées et données dispos
+
+h3. Liste des articles
+
+!>https://www.drupal.fr/sites/default/files/plan2.png!
+
+* Remontée des articles
+* date de publication antéchronologique
+* 3 par ligne
+* pagination view more
+* 9 par page
+
+h2. Fonctionnement de la page
+
+Page dynamique, de remontée [[affichage en liste des articles planète]]
