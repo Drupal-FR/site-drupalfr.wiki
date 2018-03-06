@@ -1,0 +1,7 @@
+h1. Page d'un Article planète
+
+Maquette : 
+
+h2. Affichages de ce type de contenu : 
+
+* [[affichage en liste des articles planète]]
