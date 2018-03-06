@@ -1,0 +1,12 @@
+h1. Page d'un Meetup
+
+Maquette : 
+
+
+* Florent: Est-ce qu'il y a une page détail d'un meetup ? Sur le site actuel non, on fait pointer sur la page sur meetup.com
+* Réponse : non pas de détail d'un meetup pour l'instant. On verra plus tard si on a un type de contenu meetup sur le site pour jouer avec.
+
+
+h2. Affichage de ce type de contenu
+
+* [[affichage en liste des meetups]]
