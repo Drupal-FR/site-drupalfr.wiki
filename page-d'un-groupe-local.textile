@@ -1,0 +1,7 @@
+h1. Page d'un groupe local
+
+Maquette : Comme la maquette 11 Événement-Meetup
+
+Par exemple : Emma watson serait un organisateur du groupe et il pourrait y avoir plusieurs Emma Watson.
+
+"Ils seront présents" : À voir si on garde pour rattacher les gens à des groupes et avoir potentiellement un système de mailing sur le site.
