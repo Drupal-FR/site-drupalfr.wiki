@@ -1,0 +1,63 @@
+h1. Page offres d'emploi
+
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677706/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677706/comments
+
+h2. Structure de la page
+
+h3. Entête de la page
+
+!>https://www.drupal.fr/sites/default/files/emploi1.png!
+
+* Titre de la page
+* Sous titre / mini description
+* Filtrer la liste de résultats : 
+** par région
+** par type de contrat
+
+(stipulé dans la fiche offre d'emploi)
+
+h3. Zone principale - Liste des offres
+
+!>https://www.drupal.fr/sites/default/files/emploi2.png!
+
+* Affichage en liste des offres publiées
+* Par date de publication anté-chronologie
+* 10 par page
+* avec une pagination
+
+*Changements par rapport à la maquette*
+* ajout d'une pagination en pied de page
+
+h3. Colonne - Lien proposer
+
+!>https://team.drupalfr.org/attachments/download/468/emploi3.png!
+
+* Bloc avec un lien pour soumettre une offre
+
+*Changements par rapport à la maquette*
+* on ne met pas le bloc je cherche un poste, on ne liste que des offres pas des recherches
+
+Voir le fonctionnement de la page pour la gestion des offres.
+
+h3. Colonne - dernier bloc
+
+Texte à écrire
+
+!>https://www.drupal.fr/sites/default/files/emploi4.png!
+
+*Changements par rapport à la maquette*
+* attention on ne met pas le bloc de la maquette
+* mais on le remplace par un bloc expliquant comment on peut proposer une offre
+
+Texte à écrire
+
+* Titre : Fonctionnement des offres d'emploi
+* Texte : Les offres d'emploi sont proposée en ligne et sont modérée avant publication pour la durée de x mois sur cette page du site. Seuls les membres de l'association peuvent proposer des offres. Tout abus de publication ou utilisation frauduleuse de cet espace sera sanctionné par la suppression de toutes les offres de l'utilisateur concerné, en cas de non respect ultérieur l'utilisateur pourra être bloqué du site.
+
+h2. Fonctionnement de la page
+
+* Les offres d'emploi ne peuvent être créées que par des organismes adhérents (pro)
+** Dans ce cadre ils sont connus, et les offres sont automatiquement publiées
+** a postériori, nous pourrons gérer avec les organismes les offres qui ne respectent pas le fonctionnement
+* prévoir une mini charte des offres
