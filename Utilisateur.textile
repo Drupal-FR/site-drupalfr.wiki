@@ -1,0 +1,62 @@
+h1. Utilisateur
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677703/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677703/comments
+
+h2. Structure de la page
+
+h3. Entête user
+
+!>https://www.drupal.fr/sites/default/files/user1.png!
+
+* Image de fond façon Facebook (prévoir une image par défaut)
+* Nom / prénom
+* baseline
+* compte twitter
+* compte d.o
+* site perso
+* flux planète
+* mini bio
+
+*Changements par rapport à la maquette*
+* ajout picto pour lien planète
+* ajout d'un bio
+* remplacer le membre gold par un badge "Adhérent"
+** si non adhérent : devenir adhérent
+** si adh proche de la fin : renouveler adh juste en dessous
+* à droite supprimer la ligne "actif"
+
+h3. Menu action flottant à droite
+
+!>https://www.drupal.fr/sites/default/files/user5.jpg!
+
+*Changements par rapport à la maquette*
+* on ajoute un petit menu en position flottante à droite de la page pour les liens d'action du user
+** modifier ses infos
+** adhérer
+** inscription NL
+
+*Ce menu va dans le menu utilisateur qui sera dans le header*
+
+h3. Publications
+
+!>https://www.drupal.fr/sites/default/files/user2.png!
+
+On liste les articles planète de ce user
+
+*Changements par rapport à la maquette*
+* [[affichage en liste des articles planète]]
+* ajout d'un autre bloc : mes 5 dernières questions/réponse du forum
+** on met un lien vers des questions
+
+h3. Evènements
+
+!>https://www.drupal.fr/sites/default/files/user3.png!
+
+*Changements par rapport à la maquette*
+* on aura pas des meetups mais les events de l'asso (info à cocher dans le profil user)
+** le format va changer on aura plutôt une image (la meme pour tous les user) qui représente le camp pour montrer en grille sous la même forme les events : 
+*** image / nom / ville / date
+
+h2. Fonctionnement de la page
+
+* Page profil d'un utilisateur
