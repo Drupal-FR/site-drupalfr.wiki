@@ -1,0 +1,32 @@
+h1. Page télécharger
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677707/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677707/comments
+
+h2. Structure de la page
+
+h3. Entête
+
+!>https://www.drupal.fr/sites/default/files/tel1.png!
+
+Entête de la page : texte / image
+
+h3. Version à télécharger
+
+Liste des versions présentées
+
+!>https://www.drupal.fr/sites/default/files/tel2.png!
+
+h3. Colonne : question
+
+*
+
+h3. Colonne : Docker
+
+* 
+h3. Colonne : install
+
+* 
+
+h2. Fonctionnement de la page
+
+Voir l'automatisation de cette page
