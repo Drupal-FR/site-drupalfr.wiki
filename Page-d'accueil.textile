@@ -1,6 +1,6 @@
 h1. Page d'accueil
 
-* Maquette : https://team.drupalfr.org/attachments/download/439/01_homepage.png
+* Maquette : https://team.drupalfr.org/attachments/download/439/01_homepage.png:https://team.drupalfr.org/attachments/download/439/01_homepage.png
 
 h2. Format de la page
 
