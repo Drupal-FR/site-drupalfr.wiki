@@ -1,0 +1,19 @@
+h1. Page meetups
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677700/comments/76518389":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677700/comments/76518389
+
+h2. Structure de la page
+
+!>https://www.drupal.fr/sites/default/files/10_evenements1.png!
+
+*Changements par rapport à la maquette*
+
+On revoir la composition de la maquette d'origine pour avoir une présentation un peu comme dans AirBnB.
+* la liste à gauche, au clic ça active le point sur la carte
+
+* On ne présente que les évènements à venir
+* On affiche les meetup avec les mêmes infos que dans la remontée des meetup en HP
+
+h2. Fonctionnement de la page
+
+* liste dynamique de meetups
