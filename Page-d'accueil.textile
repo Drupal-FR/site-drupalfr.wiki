@@ -61,7 +61,7 @@ h4. Liste des meetups
 
 On reprend la liste des meetups retournés par Meetups.com.
 * Tous les évènements : lien vers la [[page meetups]]
-* Utiliser l'[[affichage en liste des meetups]]
+* Utiliser l' [[affichage en liste des meetups]]
 
 Attention : toutes les infos ne sont pas disponibles.
 
@@ -88,7 +88,7 @@ h3. Bloc 5 : planète Drupal
 
 * Titre et description : Renommer en "Planète Drupal"
 * Liste des articles du planète.
-** Utiliser l'[[affichage en liste des articles planète]]
+** Utiliser l' [[affichage en liste des articles planète]]
 * Détail d'un article du planète : 
 ** regarder la récup d'image en micro-data, et s'il n'y en a pas, mettre une image par défaut
 
