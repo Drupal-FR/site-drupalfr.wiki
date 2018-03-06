@@ -1,0 +1,1 @@
+* "Specs refonte":https://github.com/Drupal-FR/site-drupalfr/wiki/Sp%C3%A9cifications-de-la-refonte
