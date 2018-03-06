@@ -1,0 +1,13 @@
+h1. Page Groupes locaux
+
+* Maquette : "Wireframe" Groupes locaux 
+
+h2. Contenu de la page :
+
+# Carte des groupes
+# Listing des groupes
+** Ville
+
+h2. Fonctionnement de la page
+
+* Les groupes sont listés dans l'ordre de date de création croissant (attention donc à la création des contenus)
