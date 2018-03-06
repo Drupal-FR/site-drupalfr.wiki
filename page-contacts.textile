@@ -1,0 +1,20 @@
+h1. Page contacts
+
+Maquette : pas de maquette pour l'instant
+
+h2. Structure de la page
+
+h3. Liste des modes de communication
+
+!>https://www.drupal.fr/sites/default/files/sans_titre-1.jpg!
+
+* Bloc de texte avec les outils dispo et les liens pour y accéder.
+* pour irc on peut avoir une sous page pour expliquer comment installer et tout
+
+h3. Formulaire
+
+* mise en place d'un formulaire de contact classique avec un envoi de mail
+
+h2. Fonctionnement de la page
+
+[[page statique simple]]
