@@ -1,0 +1,9 @@
+h1. Page Forum
+
+* Système de vote pour remonter les commentaires.
+* Système de flag pour indiquer le spam / signaler un contenu non approprié (possiblement transverse pour le mettre sur les offres d'emploi)
+* Système pour marquer un sujet comme résolu
+* tag sur les sujets
+* Système de notification pour qu'une personne puisse suivre les sujets qui l'intéressent.
+
+* Voir un système de point/karma voir potentiellement achievements pour motiver.
