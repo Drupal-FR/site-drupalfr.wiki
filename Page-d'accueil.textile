@@ -1,0 +1,99 @@
+h1. Page d'accueil
+
+* Maquette : https://team.drupalfr.org/attachments/download/439/01_homepage.png
+
+h2. Format de la page
+
+* Voir "le format de la page d'accueil sur la page de description de la structure des pages":https://github.com/Drupal-FR/site-drupalfr/wiki/Structure-du-site-et-navigation#structure-des-pages
+** le site semble être en pleine largeur sur cette page
+* Menu : mode haut sur deux entrée
+** au scroll on retrouve le menu des autres pages
+
+h2. Liste des blocs / sections
+
+h3. Bloc 1 : Présentation de Drupal
+
+!>https://www.drupal.fr/sites/default/files/entetehp1.png!
+
+Bloc texte / image : 
+* image à changer pour la HP
+* texte à écrire
+* boutons : 
+** *Télécharger* : sur la [[page télécharger]]
+** *Démo* : à remplacer par *Découvrir*, ancre vers le bloc 2.
+
+*Changements par rapport à la maquette*
+* Bouton démo devient : découvrir
+* Image à gauche change pour ne pas être cloisonné à un environnement Mac
+
+h3. Bloc 2 : Découvrir
+
+!>https://www.drupal.fr/sites/default/files/hp-bloc2.png!
+
+* Bloc de texte avec 3 pictos
+* Bouton : Découvrir les fonctionnalités pointe vers la [[page découvrir drupal]]
+
+Pas de changement de maquette pour l'instant.
+
+h3. Bloc 3 : Documentation D8 en fr
+
+Bloc pour l'instant en attente.
+Car soucis sur les doc D8 (données du site juste sur D6)
+
+* on ne sait pas encore si le contenu sera dispo
+!>https://www.drupal.fr/sites/default/files/bloc3.png!
+* on ne sait pas encore où sera le contenu : 
+** ce bloc peut devenir un lien vers une doc externe (si on a une doc en fr)
+
+A noter sur la maquette : 
+* pas de notion de temps sur les pages de doc, on pourrait revoir la notion de niveau utilisateur
+
+*Changements par rapport à la maquette*
+* le bloque pour l'instant saute
+
+h3. Bloc 4 : Rencontrez échangez (meetups)
+
+!>https://www.drupal.fr/sites/default/files/bloc4.png!
+
+* Texte d'intro : à écrire
+
+h4. Liste des meetups
+
+On reprend la liste des meetups retournés par Meetups.com.
+* Tous les évènements : lien vers la [[page meetups]]
+* Utiliser l'[[affichage en liste des meetups]]
+
+Attention : toutes les infos ne sont pas disponibles.
+
+*Changements par rapport à la maquette*
+* on remplace le texte de description (non dispo) par : 
+** Le nom du lieu + L'adresse du lieu + La date et l'heure + nb inscrit sur nombre de places dispos
+
+h4. Bloc à droite 1
+
+*Changements par rapport à la maquette*
+* on change ce contenu par une mini carte de france avec des points pour symboliser les groupes locaux
+
+h4. Bloc camp tmp
+
+* En fonction des besoins, on pourra afficher un bloc "camp" présent uniquement sur la HP
+
+h4. Bloc à droite 2
+
+* Bloc découvrir l'association : lien vers la [[page association]]
+
+h3. Bloc 5 : planète Drupal
+
+!>https://www.drupal.fr/sites/default/files/bloc5.png!
+
+* Titre et description : Renommer en "Planète Drupal"
+* Liste des articles du planète.
+** Utiliser l'[[affichage en liste des articles planète]]
+* Détail d'un article du planète : 
+** regarder la récup d'image en micro-data, et s'il n'y en a pas, mettre une image par défaut
+
+h3. Bloc 6 : Actualités de l'association (non présent sur les maquettes)
+
+Remontée des dernières actualités de l'association. Par exemple les 3 dernières.
+
+* à placer après le bloc sur la doc avant les meetups
