@@ -1,0 +1,24 @@
+h1. Page découvrir drupal
+
+Maquette : "https://team.drupalfr.org/attachments/download/453/02_decouvrir.png":https://team.drupalfr.org/attachments/download/453/02_decouvrir.png
+
+h2. Structure de la page
+
+h3. Bloc 1 : Entête
+
+!https://www.drupal.fr/sites/default/files/02_decouvrir_1.png!
+
+* Texte
+* Télécharger : [[page télécharger]]
+* Démo : lien à mettre en place dans un second temps
+
+Ce bloc est présenté sur toutes les pages enfant de cette section Découvrir.
+Au scroll, il est masqué, et le sous menu se colle donc bien au header.
+
+*Changements par rapport à la maquette*
+* sous menu est positionné comme tous les autres sous menus
+** ou il reste en dessous mais au scroll comme le bloc est masqué, cette barre est recollée au menu en mode scroll fix
+* le lien compatibilité sera remplacé par la page fonctionnalités technique ou extensions (voir "menu principal":https://github.com/Drupal-FR/site-drupalfr/wiki/Sp%C3%A9cifications-de-la-refonte#menu-principal--arbo)
+
+
+
