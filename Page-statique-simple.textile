@@ -1,0 +1,25 @@
+h1. Page statique simple
+
+* Format basique pour les pages de contenu qui ne bougent que peu.
+
+h2. Structure de la page
+
+* Entête
+* Zone de texte avec ou sans colonne
+
+h2. Fonctionnement de la page
+
+Édition possible, certaines infos peuvent être administrée dans la page
+On pourrait créer un champ body à valeur multiple pour ajouter des sections au besoin et on saisie du HTML dedans
+ça reste flexible mais on peut surcharger en css pour ces pages
+
+h2. Liste des pages concernées
+
+* [[page présentation asso]]
+* [[page adhérer]]
+* [[page découvrir drupal]]
+* [[page FAQ]]
+* [[page contribuer]]
+* [[page contacts]]
+* [[page présentation communauté]]
+
