@@ -1,0 +1,36 @@
+h1. Page références
+
+* Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677695/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677695/comments
+
+h2. Structure de la page
+
+h3. entête : 
+
+On supprime ce bloc, il n'est que sur le bloc découvrir.
+
+h3. Filtres
+
+!>https://www.drupal.fr/sites/default/files/filtres.png!
+
+* Facette pour filtrer les références dans la page
+* la liste de ces éléments est bornée
+* Clic : page ne présente que les ref taggé
+* tri : antéchronologique d'ajout
+
+h3. Liste des réf.
+
+!>https://www.drupal.fr/sites/default/files/liste-ref.png!
+
+* Liste des références présentées sous la forme d'une grille d'image
+* pagination en mode View more
+
+*Changements par rapport à la maquette*
+* Pas de description sur les références : image, nom étiquette
+
+h2. Fonctionnement de la page
+
+* Les références sont des éléments disponibles dans la base de donnée
+* Ce qui serait super c'est qu'on puisse la réutiliser dans les présentations réalisées pour les salons.
+* A voir : qui créer ces références ? est ce quon propose un petit formulaire avec une modération à priori ? ex : "https://drupalcommerce.org/showcase/feature-your-store":https://drupalcommerce.org/showcase/feature-your-store
+** serait-ce un privilège d'adhérent ?
+* *il n'y a pas de page détail d'une référence* !
