@@ -1,0 +1,47 @@
+h1. Page d'un event asso
+
+Il s'agit d'un camp, d'une rencontre, d'un sprint mais pas d'un meetup importé !
+
+Maquette : 
+* version Florent : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/212022432/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/212022432/comments
+* version design : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677701/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677701/comments
+
+h2. Structure de la page
+
+h3. Entête
+
+!>https://www.drupal.fr/sites/default/files/capture_decran_2017-03-02_a_13.39.55.png!
+
+* Image pleine largeur illustrant
+* date / lieu
+* adresse du site
+* courte description du format ...
+
+h3. Carte
+
+Bloc carte avec infos : 
+* quelques stats sur l'event
+
+*Changements par rapport à la maquette*
+* on prend plutôt le format du bloc de flo pour la composition, on garde le style de la maquette
+
+!https://www.drupal.fr/sites/default/files/capture_decran_2017-03-02_a_13.41.12.png!
+
+h3. Orga / sponsor
+
+!>https://www.drupal.fr/sites/default/files/capture_decran_2017-03-02_a_13.41.15.png!
+
+*Changements par rapport à la maquette*
+* on prend la compo du bloc de florent en pleine largeur de la page
+* on met en avant l'équipe (user ref)
+
+h3. Participants
+
+* Changements par rapport à la maquette*
+* on prend la compo pleine largeur du bloc de flo
+
+!https://www.drupal.fr/sites/default/files/capture_decran_2017-03-02_a_13.41.21.png!
+
+h2. Fonctionnement de la page
+
+* Template de node
