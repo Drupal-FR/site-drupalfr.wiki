@@ -1,0 +1,32 @@
+h1. Page liste actus
+
+* Page qui liste les contenus [[page d'une Actu]] dans une vue
+* Entrée du menu Association
+
+h2. Contenu de la page
+
+* Titre
+* Sous titre
+
+h3. Zone centrale
+
+* Liste des contenus Actu : date de publication anté-chronologique
+** pagination en bas de liste
+
+!https://www.drupal.fr/sites/default/files/actu.png!
+
+* Titre de l'actu
+* Début du texte
+* Vignette utilisateur de l'auteur / pseudo de l'auteur
+* Date de publication
+
+h3. Sidebar
+
+* [[Bloc contact]]
+* [[Bloc médiathèque]]
+
+!https://www.drupal.fr/sites/default/files/contact.png!
+
+!{width:30%}https://www.drupal.fr/sites/default/files/mediatheque.png!
+
+!{width:80%}https://www.drupal.fr/sites/default/files/capture_decran_2017-02-16_a_15.42.38.png!:https://www.drupal.fr/sites/default/files/capture_decran_2017-02-16_a_15.42.38.png
