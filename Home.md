@@ -22,5 +22,5 @@
 ## Documentation de la refonte
 
 * wiki spécifications : [[Spécifications-de-la-refonte]]
-* préprod : "https://drupal8.h337pre.drupalfr.org/home":https://drupal8.h337pre.drupalfr.org/home
+* préprod : [https://drupal8.h337pre.drupalfr.org/home](https://drupal8.h337pre.drupalfr.org/home)
 * wiki d'origine :
