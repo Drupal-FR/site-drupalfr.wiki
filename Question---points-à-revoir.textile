@@ -1,0 +1,10 @@
+h1. Question - points à revoir
+
+* Composition des pages : 
+** voir : "https://github.com/Drupal-FR/site-drupalfr/wiki/Structure-du-site-et-navigation#structure-des-pages":https://github.com/Drupal-FR/site-drupalfr/wiki/Structure-du-site-et-navigation#structure-des-pages
+** les h1 ne sont pas tous positionnés pareil, voir comment harmoniser
+
+
+* Offres d'emploi :
+** On a un cas de boîte étrangère qui s'est inscrite "https://www.drupal.fr/annuaire/prestataires/externis-resourcing":https://www.drupal.fr/annuaire/prestataires/externis-resourcing et a posté une offre d'emploi pour un poste à Paris, en dehors de la question "est-ce qu'il faut qu'on dise non à ce genre de boîte ?", au niveau du type de contenu société, on autorisera toujours uniquement les numéro de téléphone français ?
+** Réponse : on s'en fout pour l'instant car les offres d'emploi et les sociétés vont être repensés
