@@ -1,0 +1,51 @@
+h1. Page adhérer
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677693/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677693/comments
+
+h2. Structure de la page
+
+h3. Entête
+
+!>https://www.drupal.fr/sites/default/files/adh1.png!
+
+Bloc d'entête de la page
+
+*Changements par rapport à la maquette*
+* Image d'illustration sans CB
+* bouton : fonctionnement identique à la [[page présentation asso]]
+
+h3. Missions
+
+*Changements par rapport à la maquette*
+* on ne garde pas ce bloc sur cette page il est déjà que la [[page présentation asso]]
+
+h3. Packages
+
+!>https://www.drupal.fr/sites/default/files/adh3.png!
+
+Présentation des modalités d'adhésion : 
+* Particulier : 
+** badge adhérent / entreprise
+** NL adhérent
+** réduction aux event drupal camp
+** la possibilité de participer à la vie de l'association
+** pouvoir ajouter son blog sur le planète
+** être dans la liste des adhérents
+** le bouton "souscrire" renvoie dans le tunnel d'achat
+
+* Entreprise : 
+** les avantages précédmeent listés
+** pouvoir soumettre une offre d'emploi
+** le bouton "souscrire" renvoie vers un formulaire de contact
+
+* Entreprise + : 
+** expliquer la notion de plafond
+** le bouton "souscrire" renvoie vers un formulaire de contact
+
+*Changements par rapport à la maquette*
+* la troisième offre devient "Entreprise +" elle représente le plafond d'adhésion
+* on ajoute des avantages adhérents
+
+h2. Fonctionnement de la page
+
+[[page statique simple]]
