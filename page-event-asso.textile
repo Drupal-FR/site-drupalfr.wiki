@@ -1,0 +1,15 @@
+h1. Page event asso
+
+Maquette : pas de maquette pour l'instant
+
+h2. Structure de la page
+
+!>https://www.drupal.fr/sites/default/files/events_1.jpg!
+
+* Entêtre : titre de la page + sous titre
+* Contenu : liste des events asso
+
+h2. Fonctionnement de la page
+
+* Remontée des event asso (camp and co hors meetup)
+** lien vers [[page d'un event asso]]
