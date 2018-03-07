@@ -1,0 +1,41 @@
+h1. Page contribuer
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677692/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677692/comments
+
+h2. Structure de la page
+
+h3. Entête
+
+!>https://www.drupal.fr/sites/default/files/contrib1.png!
+
+Texte / desc / Image
+
+h3. Contenu de la page
+
+Zone de texte avec formatage simple (reprendre le contenu du site actuel)
+
+!>https://www.drupal.fr/sites/default/files/contrib2.png!
+
+h3. Colonne - poser une question
+
+Bloc qui point vers la [[page forum]]
+
+h3. Colonne  - projets
+
+*Changements par rapport à la maquette*
+* on supprime ce bloc
+* on ajoute deux nouveaux blocs
+!>https://www.drupal.fr/sites/default/files/contrib3.png!
+* Participer à l'aventure
+** avec un lien ou les modes de contacts (IRC / FB / ...)
+* Prochaines rencontres
+** Bloc Meetup idem HP mais en colonne
+
+h3. Contenu - Stats
+
+*Changements par rapport à la maquette*
+* on supprime ce bloc
+
+h2. Fonctionnement de la page
+
+[[page statique simple]]
