@@ -1,0 +1,18 @@
+h1. Éléments graphiques manquants
+
+h2. Maquette / Images
+
+* -Header : picto user-
+* maquette : page résultat de recherche
+* maquette [[page d'une actu]]
+* "Image démo drupal bloc 1 HP":https://github.com/Drupal-FR/site-drupalfr/wiki/Page-d%27accueil#bloc-%C3%A0-droite-1
+* "carte des groupes locaux sur la HP":https://github.com/Drupal-FR/site-drupalfr/wiki/Page-d%27accueil#bloc-%C3%A0-droite-1
+* remonté des articles du planète : créer une image par défaut s'il n'y a pas d'image
+
+h2. Contenus
+
+* "Texte qui sommes nous dans le footer":https://github.com/Drupal-FR/site-drupalfr/wiki/Structure-du-site-et-navigation#colonne-1--qui-sommes-nous-
+* "texte du bloc Rencontrez échangez":https://github.com/Drupal-FR/site-drupalfr/wiki/Page-d%27accueil#bloc-4--rencontrez-%C3%A9changez-meetups
+* "Liste des filtres pour les références":https://github.com/Drupal-FR/site-drupalfr/wiki/page-r%C3%A9f%C3%A9rences#filtres
+* "Description de la page FAQ":https://github.com/Drupal-FR/site-drupalfr/wiki/page-FAQ#zone-centrale--ent%C3%AAte-de-la-page
+* "Vidéo de présentation":https://github.com/Drupal-FR/site-drupalfr/wiki/page-FAQ#colonne--vid%C3%A9os
