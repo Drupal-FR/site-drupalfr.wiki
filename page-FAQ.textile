@@ -1,0 +1,59 @@
+h1. Page FAQ
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677690/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677690/comments
+
+h2. Structure de la page
+
+h3. Zone centrale - Entête de la page
+
+!>https://www.drupal.fr/sites/default/files/faq1.png!
+
+* Titre de la page
+* Sous titre
+* Description rapide
+
+Texte à compléter.
+
+h3. Zone centrale - Détail d'une question/réponse
+
+!>https://www.drupal.fr/sites/default/files/faq2.png!
+
+* Tag de la question : ajouter un tag "Fonctionnement du site", "l'association", ...
+* Question
+* Réponse rapide
+
+*Changements par rapport à la maquette*
+* pas de personnalisation des questions
+** les sujets de forum pourront l'être eux
+
+h3. Colonne - Poser une question
+
+!>v!
+
+* Bloc de la colonne de gauche
+* Lien vers la [[page forum]]
+** pour ajouter une question ou demander de l'aide sur drupal
+
+h3. Colonne - Vidéos
+
+!https://www.drupal.fr/sites/default/files/faq4.png!
+
+* Mise en avant d'une présentation vidéo de Drupal.
+* Contenu qui pourrait ne pas etre présent tout de suite
+
+h3. Colonne - dernières questions
+
+!>https://www.drupal.fr/sites/default/files/faq5.png!
+
+* Remonte les x dernières questions du forum
+
+*Changements par rapport à la maquette*
+* les questions sont ici personnalisées
+* on pourrait avoir l'auteur de la question (comme ce qui était présent dans le coeur de la page
+
+h2. Fonctionnement de la page
+
+* La FAQ présentera plus des questions de fonctionnement sur l'asso que sur Drupal
+* Les questions Drupal sont dans la doc ou le forum.
+
+[[page statique simple]]
