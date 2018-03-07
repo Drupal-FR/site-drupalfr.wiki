@@ -23,4 +23,5 @@
 
 * wiki spécifications : [[Spécifications-de-la-refonte]]
 * préprod : [https://drupal8.h337pre.drupalfr.org/home](https://drupal8.h337pre.drupalfr.org/home)
-* wiki d'origine :
+* [maquette](https://projects.invisionapp.com/share/HZ9S0P5C8#/screens)
+* wiki d'origine  
