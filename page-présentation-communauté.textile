@@ -1,0 +1,35 @@
+h1. Page présentation communauté
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677699/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677699/comments
+
+h2. Structure de la page
+
+h3. Entête
+
+!>https://www.drupal.fr/sites/default/files/comm1.png!
+
+* Texte avec données
+* Voir les données qui seraient dispo
+* si rien de bien on va plutot présenter les groupes locaux avec une carte comme sur la [[page d'accueil]]
+
+h3. Missions
+
+*Changements par rapport à la maquette$
+* on ajouter une couleur de fond à ce bloc
+* on change le logo module par une pièce de puzzle plutôt
+* on ajoute la zone évènement comme sur la [[page présentation asso]]
+
+!https://www.drupal.fr/sites/default/files/com2.png!
+
+h3. Stats
+
+
+!>https://www.drupal.fr/sites/default/files/com3.png!
+
+*Changements par rapport à la maquette*
+* on change les chiffres, on ne remet pas ceux de d.o
+* x évent / y personnes / z l de café / nb de meetup ...
+
+h2. Fonctionnement de la page
+
+[[page statique simple]]
