@@ -1,0 +1,50 @@
+h1. Page présentation asso
+
+Maquette : "https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677705/comments":https://projects.invisionapp.com/share/HZ9S0P5C8#/screens/211677705/comments
+
+h2. Structure de la page
+
+h3. Entête de la page
+
+!>https://www.drupal.fr/sites/default/files/asso1.png!
+
+* Texte de présentation titre/soustitre
+* Lien d'adhésion
+
+*Changements par rapport à la maquette*
+* Le visuel : inclure du féminin dedans
+* Le bouton d'adhésion : 
+** ne présenter qu'un seul bouton
+*** si je suis connecté et adhérent : renouveler
+*** si je suis connecté mais non adhérent ou si je suis anonyme : Adhérer
+
+h3. Mission
+
+!>https://www.drupal.fr/sites/default/files/asso2.png!
+
+Bloc qui liste les missions de l'asso
+
+*Changements par rapport à la maquette*
+* ajout d'une case en plus qui fait la largeur des autres en une ligne en dessous pour ajouter les évènements
+
+* Organiser des évènements ou quelque chose comme ça
+
+h3. Composition du bureau
+
+!>https://www.drupal.fr/sites/default/files/asso3.png!
+
+Liste des membres du bureau : nom/prénom/photo (en N&B si trop cracra)/@twitter
+
+* il faut que le bloc soit flexible pour la taille des bloc, car la compo du bureau change potentiellement tous les ans et le nombre de membre n'est pas fixe.
+
+h3. Contactez nous
+
+!https://www.drupal.fr/sites/default/files/asso4.png!
+
+* Lien vers la page de contact
+
+h2. Fonctionnement de la page
+
+[[page statique simple]]
+
+
