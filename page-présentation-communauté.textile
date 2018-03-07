@@ -14,7 +14,7 @@ h3. Entête
 
 h3. Missions
 
-*Changements par rapport à la maquette$
+*Changements par rapport à la maquette*
 * on ajouter une couleur de fond à ce bloc
 * on change le logo module par une pièce de puzzle plutôt
 * on ajoute la zone évènement comme sur la [[page présentation asso]]
