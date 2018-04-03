@@ -8,7 +8,7 @@
 * Résolution des conflits :
   * `git add FICHIER_EN_CONFLIT`
   * `git rebase --continue`
-* Lancement script d'update : `./scripts/updade.sh`
+* Lancement script d'update : `./scripts/update.sh`
   * le script va :
     * mettre à jour les sources avec un `composer install`
     * lancer les update de base de données
