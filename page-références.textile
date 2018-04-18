@@ -34,3 +34,6 @@ h2. Fonctionnement de la page
 * A voir : qui créer ces références ? est ce quon propose un petit formulaire avec une modération à priori ? ex : "https://drupalcommerce.org/showcase/feature-your-store":https://drupalcommerce.org/showcase/feature-your-store
 ** serait-ce un privilège d'adhérent ?
 * *il n'y a pas de page détail d'une référence* !
+
+* La création du contenu est disponible à la contribution
+** en revanche, la publication et la modération est faite par l'administrateur
