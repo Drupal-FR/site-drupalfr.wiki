@@ -1,9 +1,12 @@
+## Spécificités sous Windows
+
 ## Installation
 
 * Se placer à la racine du projet
 * Lancer le script : `scripts/init.sh`
-* Adapter les fichiers suivants à votre configuration:
+* Adapter les fichiers suivants à votre configuration :
   * .env
+      * spécificité sous Windows : Mettre dans le fichier une ligne `COMPOSE_CONVERT_WINDOWS_PATHS=1`
   * docker-compose.yml
   * scripts/script-parameters.local.sh
   * conf/drupal/default/settings.local.php
