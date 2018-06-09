@@ -26,7 +26,7 @@ docker-compose exec web /bin/bash
 * Exécuter les commandes suivantes :
 
 ```bash
-cd ..
+cd /project (si nécessaire)
 ./scripts/install.sh
 ```
 
