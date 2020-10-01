@@ -1,5 +1,3 @@
-## Spécificités sous Windows
-
 ## Installation
 
 * Se placer à la racine du projet
