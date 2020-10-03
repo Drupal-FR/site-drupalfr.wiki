@@ -3,6 +3,9 @@
 * Partir d'un environnement sans surcharge de configuration Drupal
 * Création d'une branche locale qui suit la branche 8.x-1.x : `git checkout -b NOM_BRANCHE --track origin/8.x-1.x`
 * Développement, si besoin export de configuration : `drush config:export`
+
+/!\ Pensez à faire un [squash commit](https://stackoverflow.com/questions/5189560/squash-my-last-x-commits-together-using-git) avant de pousser votre PR/!\
+
 * Commit : `git commit`
 * Récupération des derniers commits si nécessaire : `git pull --rebase`
 * Résolution des conflits :
