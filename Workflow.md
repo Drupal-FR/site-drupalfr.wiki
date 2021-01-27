@@ -43,6 +43,17 @@
 * Supprimer la branche NOM_BRANCHE une fois mergée.
 * Fermer issue et/ou pull request.
 
+## Fonctionnement de la CI Github
+
+### Introduction
+Deux fichiers yaml sont présent pour la CI, l'un s’exécutant à la création de la PR ([pr.yml](https://github.com/Drupal-FR/site-drupalfr/blob/8.x-1.x/.github/workflows/pr.yml)) et l'autre au merge de la pr ([deploy.yml](https://github.com/Drupal-FR/site-drupalfr/blob/8.x-1.x/.github/workflows/deploy.yml)).
+
+### À la création de la PR
+Une fois la PR créée, la CI Github, va exécuter sur une Ubuntu, la vérification des Coding Standard Drupal, sur les modules Custom du projet.
+
+### À la validation de la PR
+Une fois la PR Validé par un administrateur du projet, la CI Github, va exécuter sur une Ubuntu, une deploy sur le site develop. Pour cela il va merger de la branche 8.x-1.x vers la branche develop du repository "Upstream"
+
 ## Remarques sur la gestion de la configuration Drupal
 
 Nous sommes passés de Features à Config split, Config ignore, Config installer.
