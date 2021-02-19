@@ -1,7 +1,7 @@
 ## Pré-requis
 
-* Composer
-* PHP 5.6+ (7.1+ recommandé)
+* Composer 2
+* PHP 7.3+ recommandé
 * un serveur web (plutôt Apache) paramétré avec un virtual host sur un nom de domaine local
 * une base de données (plutôt Mysql / Mariadb / Percona) avec un nom d'utilisateur
 * un serveur Solr (6+, 7+ recommandé) paramétré avec la configuration fournie par le module search API solr (sinon certaines pages ou blocs ne fonctionneront pas)
@@ -12,8 +12,8 @@ Facultatif :
 * NodeJs (8+) : pour pouvoir compiler les assets
 
 Voir les Dockerfile suivants pour avoir plus de détails sur les librairies installées :
-* https://github.com/FlorentTorregrosa/docker-drupal-project/blob/8.x/docker-images/php-apache/Dockerfile
-* https://github.com/FlorentTorregrosa/docker-drupal-project/blob/8.x/docker-images/php-apache-dev/Dockerfile
+* https://gitlab.com/florenttorregrosa-docker/images/docker-drupal-php/-/blob/develop/docker-images/drupal-php/7.3/apache/Dockerfile
+* https://gitlab.com/florenttorregrosa-docker/images/docker-drupal-php-dev/-/blob/develop/docker-images/drupal-php-dev/7.3/apache/Dockerfile
 
 ## Installation
 
